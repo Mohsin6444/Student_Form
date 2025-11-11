@@ -1,0 +1,229 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+*{
+    font-family: "Outfit", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+body{
+    /* background-image: url("../../images/bg-form.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center; */
+    height: 100%;
+    background-color: #5841ac;
+}
+h1{
+    padding-bottom: 30px;
+    position: relative;
+    z-index: 1;
+    color: darkblue;
+}
+
+.form{
+    width: 550px;
+    margin: 80px auto;
+    padding: 40px;
+    background-color: white;
+    position: relative;
+    z-index: 0;
+    border-radius: 40px;
+}
+input:focus {
+  outline: none;
+  box-shadow: none;
+}
+.form::after{
+    content: "";
+    background-color: aqua;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 17%;
+    border-bottom-left-radius: 100px;
+    border-bottom-right-radius: 100px;
+    z-index: -1;
+}
+input,select{
+    width: 100%;
+    padding: 4px;
+    border: none;
+    background-color: transparent;
+    border-bottom: 1px solid grey;
+}
+.gender input,.language input{
+    width: auto;
+    margin-right: 5px;
+}
+.gender label,.language label{
+    padding-right: 10px;
+}
+.name,.dob,.father-name,.address,.age,.email,.country,.state,.city,.pincode,.language,.gender{
+    padding-bottom: 14px;
+}
+
+button{
+    margin-top: 10px;
+    padding: 5px 20px;
+}
+p{
+    padding-top: 5px;
+    color: red;
+}
+table{
+    margin: 0 auto;
+    text-align: center;
+    background-color: white;
+    border-radius: 5px;
+    padding: 20px;
+}
+th,td{
+    padding: 7px;
+    border: 1px solid ;
+    border-radius: 5px;
+}
+.input-error{
+    border: 1px solid red;
+}
+button{
+    border: none;
+    border-radius: 20px;
+    color: darkblue;
+    background-color: aqua;
+    margin-right: 10px;
+    padding: 10px 50px;
+    font-size: 16px;
+    cursor: pointer;
+}
+label{
+    display: inline-block;
+    padding-bottom: 5px;
+}
+.star{
+    padding-left: 3px;
+    color: red;
+}
+.second-row{
+    display: flex;
+    gap: 20px;
+}
+.dob,.father-name,.country,.state,.language,.gender{
+    width: 50%;
+}
+.btn{
+    text-align: center;
+    margin-top: 20px;
+}
+button:hover{
+    background-color: #5841ac;
+    color: white;
+    transition-duration: 1s;
+}
+.search{
+    width: 100%;
+    border: 1px solid;
+    border-radius: 40px;
+    padding: 8px;
+    background-color: white;
+}
+.table-top{
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 40px;
+}
+.form-table{
+    padding: 40px 60px;
+    margin: 140px 50px;
+    background-color: whitesmoke;
+    border-radius: 30px;
+}
+.tablebody:hover{
+    background-color:lightsteelblue;
+}
+.btn-edit,.btn-delete{
+    border-radius: 10px;
+    color: white;
+    margin: 0;
+}
+
+th{
+    background-color: grey;
+    color: white;
+}
+td{
+    color: indigo;
+    border: 1px solid black;
+    font-size: 14px;
+    border: none;
+}
+tr:nth-child(even) {
+  background-color: lightgray;
+}
+
+tr:nth-child(odd) {
+  background-color: white;
+}
+.search-bar{
+    position: relative;
+    display: flex;
+    gap: 10px;
+}
+.search-img{
+    width: 8%;
+    position: absolute;
+    top: 50%;
+    transform: translateY(calc(-50%));
+    right: 43px;
+}
+.search-img img{
+    width: 100%;
+}
+.edit,.delete{
+    width: 25px;
+}
+.modify{
+    padding: 10px 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+h2 span{
+    color: burlywood;
+}
+.css-13cymwt-control{
+    border: none;
+}
+.add{
+    width: 25px;
+    align-self: center;
+}
+.add img{
+    width: 100%;
+}
+a{
+    cursor: pointer;
+}
+.input-field{
+    padding-bottom: 15px;
+}
+input[name="gender"],input[name="language"]{
+    width: auto;
+    margin-right: 10px;
+}
+label{
+    display: inline-block;
+    padding-right: 10px;
+}
